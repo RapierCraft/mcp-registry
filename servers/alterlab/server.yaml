@@ -12,8 +12,8 @@ meta:
     - remote
 about:
   title: AlterLab
-  description: Web scraping, structured data extraction, search and screenshots for AI agents, with proxy rotation and automatic challenge resolution.
-  icon: https://www.google.com/s2/favicons?domain=alterlab.io&sz=128
+  description: Read, search and crawl public web pages from an AI agent. Returns Markdown, text, HTML or JSON, and takes full-page screenshots.
+  icon: https://alterlab.io/logo.png
 remote:
   transport_type: streamable-http
   url: https://mcp.alterlab.io/mcp
